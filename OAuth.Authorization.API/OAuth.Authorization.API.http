@@ -1,0 +1,6 @@
+@OAuth.Authorization.API_HostAddress = http://localhost:5023
+
+GET {{OAuth.Authorization.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
